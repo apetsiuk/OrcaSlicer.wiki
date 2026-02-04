@@ -3,8 +3,10 @@ The original build instructions located here: [**How to build OrcaSlicer**](http
 ```bash
 # Open as application:
 open build/arm64/OrcaSlicer/OrcaSlicer.app
+open build/src/OrcaSlicer.app
 # Open the Xcode project:
 open build/arm64/OrcaSlicer.xcodeproj
+open xcode_build/OrcaSlicer.xcodeproj
 ```
 
 If CMAKE is not visible, may be helpful: [1](https://github.com/OrcaSlicer/OrcaSlicer/issues/4920).
