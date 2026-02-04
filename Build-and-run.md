@@ -66,7 +66,7 @@ mkdir xcode_build && cd xcode_build
 # Generate the .xcodeproj file
 # We explicitly point to the built deps and the Homebrew xz (LibLZMA)
 cmake .. -G Xcode \
-    -DCMAKE_PREFIX_PATH="/Users/$(whoami)/WORKSPACE/OrcaSlicer/deps/build/OrcaSlicer_dep/usr/local" \
+    -DCMAKE_PREFIX_PATH="$PWD/../deps/build/OrcaSlicer_dep/usr/local" \
     -DCMAKE_OSX_SYSROOT=$(xcrun --show-sdk-path) \
     -DLIBLZMA_INCLUDE_DIR=$(brew --prefix xz)/include \
     -DLIBLZMA_LIBRARY=$(brew --prefix xz)/lib/liblzma.dylib
