@@ -12,7 +12,7 @@ If CMAKE is not visible, may be helpful: [1](https://github.com/OrcaSlicer/OrcaS
 
 ## Alternative Build Guide for macOS (Apple Silicon) 
 
-Some time these instructions may not work on Apple Silicon. 
+Sometimes the original instructions may not work on Apple Silicon. 
 
 #### 1. Prerequisites
 Ensure you have the full Xcode app installed (not just Command Line Tools) and Homebrew.
